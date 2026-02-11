@@ -1,0 +1,18 @@
+### Crear una nueva jornada laboral
+POST http://localhost:8080/api/v1/jornadas
+Content-Type: application/json
+
+{
+  "fecha": "2026-02-11",
+  "kmInicial": 200,
+  "kmFinal": 100,
+  "totalViajes": 22,
+  "ingresosBrutos": 95000,
+  "gastoCombustible": 18500,
+  "gastoArriendo": 12000,
+  "ahorroOperativo": 5000
+}
+
+### Get All jornadas laborales
+GET http://localhost:8080/api/v1/jornadas
+Content-Type: application/json
